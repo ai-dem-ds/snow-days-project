@@ -1,0 +1,17 @@
+# Python / environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter Checkponts
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Data (optional: only ignore processed)
+data/processed/
+
+# VS Code settings (optional)
+.vscode/
